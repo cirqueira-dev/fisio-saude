@@ -87,7 +87,7 @@ desenvolvimento:
 
 ## Autor
 
-**Clayton [sobrenome]**  
+**Clayton Cirqueira**  
 Desenvolvedor Web e Professor  
 [LinkedIn](https://www.linkedin.com/in/claytoncirqueira/) · 
 [GitHub](https://github.com/cirqueira-dev)
