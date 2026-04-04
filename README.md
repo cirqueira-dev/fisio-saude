@@ -64,7 +64,7 @@ e respeito à preferência de movimento reduzido do sistema.
 ## Como Rodar Localmente
 
 ```bash
-git clone https://github.com/seu-usuario/fisio-saude.git
+git clone https://github.com/cirqueira-dev/fisio-saude.git
 cd fisio-saude
 ```
 
